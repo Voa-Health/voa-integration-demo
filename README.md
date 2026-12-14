@@ -62,7 +62,7 @@ Regras que valem para qualquer integração:
 
 ## Rodar com o seu parceiro
 
-Pré-requisitos: Node 20.9+, pnpm e um parceiro cadastrado pela Voa. Peça o cadastro à Voa: você recebe o `client_id` e o `client_secret`.
+Pré-requisitos: Node 20.9+, pnpm e credenciais de parceiro (`client_id` e `client_secret`) emitidas pela Voa. Para solicitar, escreva para [integration@voahealth.com](mailto:integration@voahealth.com) seguindo as instruções de [como obter `client_id` e `client_secret`](https://docs.voa.health/integracao/plugin/ticket#cadastro).
 
 ```sh
 pnpm install
